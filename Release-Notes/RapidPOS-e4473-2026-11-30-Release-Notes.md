@@ -6,7 +6,7 @@ Release Date: November 30, 2026
 ## Overview
 This release includes an enhancement to the Rapid Form Assistant and bug fixes for the e4473 Cashier App and the Rapid Form Assistant, improving NICS section validation and ensuring NICS responses are only entered on the correct e4473 when the user chooses to enter them.
 
-Note:If your store does not use the Rapid Form Assistant, you can disregard the Form Assistant portions of this release.
+Note: If your store does not use the Rapid Form Assistant, you can disregard the Form Assistant portions of this release.
 
 The Rapid Form Assistant update has been submitted to the Web Store for approval, which typically takes a few hours but can take up to 72 hours. Once approved, the Form Assistant should update automatically. You can also manually check for and apply the update from your browser's extensions page.
 
